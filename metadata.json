@@ -1,0 +1,7 @@
+{
+  "name": "Shri Ganpati Boys Hostel",
+  "description": "A modern, professional website for Shri Ganpati Boys Hostel in Patna, Bihar, featuring facilities, reviews, and booking options.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
